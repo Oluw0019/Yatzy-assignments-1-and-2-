@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yatzy Game</title>
+  <link rel="stylesheet" href="yatzy.css">
+</head>
+<body>
+  <header>
+    <h1>Yatzy Game</h1>
+    <p>Roll the dice and score points in different categories!</p>
+  </header>
+
+  
+  <div class="game-container">
+    <div class="game-board">
+      <div class="game-info">
+        <p id="rolls-left">Total number of rolls: 3</p>
+        <p id="game-message">Click "Roll Dice" to start your turn!</p>
+      </div>
+
+      <div class="dice-container">
+        <div class="dice" data-index="0">?</div>
+        <div class="dice" data-index="1">?</div>
+        <div class="dice" data-index="2">?</div>
+        <div class="dice" data-index="3">?</div>
+        <div class="dice" data-index="4">?</div>
+      </div>
+
+      <div class="controls">
+        <button id="roll-button">Roll Dice</button>
+        <button id="end-turn-button" disabled>End Turn</button>
+        <button id="new-game-button">New Game</button>
+      </div>
+    </div>
+
+    <div class="scorecard">
+      <h2>Scorecard</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody id="scorecard-body"></tbody>
+      </table>
+      <div class="total-score">
+        Total Score: <span id="total-score">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="game-over" class="game-over" style="display: none;">
+    <h2>Game Over!</h2>
+    <p>Your final score is: <span id="final-score">0</span></p>
+    <p id="final-message"></p>
+    <button id="play-again-button">Play Again</button>
+  </div>
+
+  <script src="yatzy.js"></script>
+</body>
+</html>
